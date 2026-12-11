@@ -1,13 +1,13 @@
 import BlogSection from "@/components/BlogsSection";
 import AmenitiesPage from "./AmenitiesPage";
-import { pageSchema } from "@/lib/seo";
+import { pageMetadata, pageSchema } from "@/lib/seo";
 
 const PAGE = {
   path: "/amenities",
   name: "Amenities",
-  title: "Adarsh Willow Bay Amenities: Luxury Facilities List",
+  title: "Adarsh Willow Bay Amenities | 40+ Facilities | Clubhouse",
   description:
-    "Explore Adarsh Willow Bay amenities, including a proposed 50,000 sq. ft. clubhouse, 40+ facilities and approximately 80% open space.",
+    "Explore proposed Adarsh Willow Bay amenities, including a 50,000 sq. ft. clubhouse, more than 40 indoor and outdoor facilities, 1,636 parking spaces and approximately 80% open space.",
   keywords: [
     "Adarsh Willow Bay",
     "Adarsh Willow Bay amenities",
@@ -27,46 +27,56 @@ const PAGE = {
 // FAQ schema – keep in sync with the FAQ section in AmenitiesPage.jsx
 const FAQS = [
   {
-    q: "How many amenities are planned at Adarsh Willow Bay?",
-    a: "According to the project website, Adarsh Willow Bay is planned with more than 40 amenities. Buyers should refer to the latest official amenity schedule for the complete list of facilities.",
+    q: "How many amenities are there at Adarsh Willow Bay?",
+    a: "Adarsh Willow Bay is planned with more than 40 indoor and outdoor amenities. The final list of individual facilities should be checked in the latest project brochure.",
+  },
+  {
+    q: "What are the main amenities at Adarsh Willow Bay?",
+    a: "The project is planned with a 50,000 sq. ft. clubhouse and more than 40 indoor and outdoor lifestyle amenities. The final brochure will confirm the individual facilities.",
+  },
+  {
+    q: "Does Adarsh Willow Bay have a clubhouse?",
+    a: "Yes. The project details specify a proposed 50,000 sq. ft. clubhouse as a key shared lifestyle facility.",
+  },
+  {
+    q: "Are there indoor and outdoor amenities?",
+    a: "Yes. More than 40 indoor and outdoor amenities are proposed as part of the project's lifestyle planning.",
+  },
+  {
+    q: "How much open space is planned at Adarsh Willow Bay?",
+    a: "Approximately 80% of the project area is stated to be planned as open space. Buyers should verify the final approved layout for its exact distribution.",
+  },
+  {
+    q: "Are there amenities for children?",
+    a: "The project is planned with a range of indoor and outdoor lifestyle facilities. The specific children's play areas and activity facilities should be confirmed in the official amenity schedule.",
+  },
+  {
+    q: "Are there facilities for senior citizens?",
+    a: "The project has a broad proposed amenity programme. Dedicated senior citizen facilities, seating areas and other age-specific features should be verified from the final brochure.",
   },
   {
     q: "What is the clubhouse size at Adarsh Willow Bay?",
-    a: "The project website reports an approximately 50,000 sq. ft. clubhouse. The final layout and facilities should be verified through the developer's official project documents.",
-  },
-  {
-    q: "What is the open space percentage at Adarsh Willow Bay?",
-    a: "According to the supplied project details, Adarsh Willow Bay has approximately 80% open space. Buyers should verify this figure against the approved site plan and clarify which areas are included.",
-  },
-  {
-    q: "What fitness amenities are available at Adarsh Willow Bay?",
-    a: "The homepage refers to 40+ indoor and outdoor amenities, including a clubhouse, but does not provide a verified individual fitness list. Buyers should check the official amenity schedule for the gymnasium, swimming pool, yoga facilities and jogging track.",
-  },
-  {
-    q: "What facilities are included in the Adarsh Willow Bay clubhouse?",
-    a: "The homepage reports a proposed 50,000 sq. ft. clubhouse with more than 40 indoor and outdoor amenities. Buyers should request the latest clubhouse layout to verify individual recreational and community spaces.",
+    a: "The proposed clubhouse covers approximately 50,000 sq. ft.",
   },
   {
     q: "Does Adarsh Willow Bay have sports facilities?",
-    a: "The homepage confirms 40+ proposed indoor and outdoor amenities but does not identify every sports facility. Buyers should consult the official amenity list for indoor games, badminton courts and other sports areas.",
+    a: "The project is planned with indoor and outdoor amenities. The exact sports facilities and activity areas should be confirmed through the latest official amenity plan.",
   },
   {
-    q: "What outdoor amenities are planned at Adarsh Willow Bay?",
-    a: "The homepage reports approximately 80% open space and 40+ proposed amenities. Buyers should review the approved landscape plan for gardens, walking pathways, seating areas and recreational spaces.",
+    q: "How many parking spaces are proposed?",
+    a: "The project details indicate 1,636 proposed car parking spaces. The final allocation and parking arrangements should be checked in the sale documents.",
   },
   {
-    q: "Does Adarsh Willow Bay offer amenities for children and families?",
-    a: "The homepage confirms 40+ proposed amenities but does not identify every children's or family facility. Buyers should check the official amenity schedule for playgrounds, activity areas and other family-oriented facilities.",
+    q: "Where is Adarsh Willow Bay located?",
+    a: "The project is located on Bellandur Lake Road, Kariyammana Agrahara, Bellandur, Bangalore, Karnataka 560037.",
   },
   {
-    q: "What security and essential facilities are provided at Adarsh Willow Bay?",
-    a: "The supplied project details do not specify the complete security and building-service provisions. Buyers should verify CCTV surveillance, access control, fire safety systems, lifts, parking and power backup through the relevant project specifications.",
-  },
-  {
-    q: "How can buyers verify the Adarsh Willow Bay amenities list before booking?",
-    a: "Buyers should request the latest official amenity schedule, clubhouse plan, landscape layout and approved building specifications. They should also confirm which facilities will be ready at possession and whether any maintenance or usage charges apply.",
+    q: "How can buyers verify the amenities?",
+    a: "Buyers should review the latest project brochure, RERA registration details, sanctioned plans and approved amenity schedule to confirm the facilities included in the project.",
   },
 ];
+
+export const metadata = pageMetadata(PAGE);
 
 export default function Page() {
   const schema = pageSchema(PAGE);

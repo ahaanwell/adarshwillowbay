@@ -1,13 +1,13 @@
 import BlogSection from "@/components/BlogsSection";
 import PricePage from "./PricePage";
-import { pageSchema } from "@/lib/seo";
+import { pageMetadata, pageSchema } from "@/lib/seo";
 
 const PAGE = {
   path: "/price",
   name: "Price",
-  title: "Adarsh Willow Bay Price for 2, 3, 3.5 & 4 BHK",
+  title: "Adarsh Willow Bay Price | 2, 3, 3.5 & 4 BHK | ₹2.07 Cr*",
   description:
-    "Check Adarsh Willow Bay prices from ₹2.07 Cr for 2, 3, 3.5 & 4 BHK apartments on Bellandur Lake Road, including sizes and cost-sheet guidance.",
+    "Check indicative Adarsh Willow Bay prices from ₹2.07 Cr to ₹5.04 Cr for 2, 3, 3.5 and 4 BHK apartments on Bellandur Lake Road, including sizes, cost sheet and payment guidance.",
   keywords: [
     "Adarsh Willow Bay",
     "Adarsh Willow Bay price",
@@ -29,50 +29,68 @@ const PAGE = {
 // FAQ schema – keep in sync with the FAQ section in PricePage.jsx
 const FAQS = [
   {
-    q: "What is the price of Adarsh Willow Bay apartments?",
-    a: "The homepage lists starting prices from ₹2.07 Cr for 2 BHK, ₹2.88 Cr for 3 BHK, ₹3.78 Cr for 3.5 BHK and ₹5.04 Cr for 4 BHK apartments. Buyers should request the latest official price sheet for unit-specific pricing.",
+    q: "What is the starting price of Adarsh Willow Bay?",
+    a: "The indicative starting price is ₹2.07 Cr for a 2 BHK apartment.",
   },
   {
-    q: "What is the Adarsh Willow Bay 2 BHK apartment price?",
-    a: "The homepage lists a starting price of ₹2.07 Cr for 2 BHK apartments sized 1,150–1,350 sq. ft. Buyers should obtain a unit-specific quotation from the developer.",
+    q: "What is the highest apartment price at Adarsh Willow Bay?",
+    a: "The indicative starting price for 4 BHK apartments is ₹5.04 Cr.",
   },
   {
-    q: "What is the Adarsh Willow Bay 3 BHK apartment price?",
-    a: "The homepage lists a starting price of ₹2.88 Cr for 3 BHK apartments sized 1,600–1,950 sq. ft. The final cost should be confirmed through the latest official price sheet.",
+    q: "What are the apartment configurations available?",
+    a: "The project offers proposed 2, 3, 3.5 and 4 BHK apartment configurations.",
   },
   {
-    q: "What is the Adarsh Willow Bay 3.5 BHK apartment price?",
-    a: "The homepage lists a starting price of ₹3.78 Cr for 3.5 BHK apartments sized 2,100–2,600 sq. ft. Buyers should obtain the latest official unit-specific quotation.",
+    q: "What is the size range of apartments?",
+    a: "Apartment sizes range from approximately 1,150 sq. ft. to 4,000 sq. ft.",
   },
   {
-    q: "What is the Adarsh Willow Bay 4 BHK apartment price?",
-    a: "The homepage lists a starting price of ₹5.04 Cr for 4 BHK apartments sized 2,800–4,000 sq. ft.",
+    q: "What is the price of a 2 BHK apartment?",
+    a: "The indicative starting price of a 2 BHK apartment is ₹2.07 Cr.",
   },
   {
-    q: "What is the Adarsh Willow Bay price list based on apartment size?",
-    a: "The homepage lists 2 BHK apartments of 1,150–1,350 sq. ft., 3 BHK apartments of 1,600–1,950 sq. ft., 3.5 BHK apartments of 2,100–2,600 sq. ft., and 4 BHK apartments of 2,800–4,000 sq. ft.",
+    q: "What is the price of a 3 BHK apartment?",
+    a: "The indicative starting price of a 3 BHK apartment is ₹2.88 Cr.",
   },
   {
-    q: "What additional charges should buyers consider when calculating the Adarsh Willow Bay price?",
-    a: "Depending on applicable regulations and the purchase terms, additional costs may include stamp duty, registration charges, applicable GST, maintenance deposits, parking charges and utility-related fees. Buyers should request a written cost sheet to confirm which charges apply.",
+    q: "What is the price of a 3.5 BHK apartment?",
+    a: "The indicative starting price of a 3.5 BHK apartment is ₹3.78 Cr.",
   },
   {
-    q: "Does the Adarsh Willow Bay price include parking and maintenance charges?",
-    a: "The supplied project information does not confirm whether parking and maintenance charges are included in the apartment price. Buyers should request a written quotation specifying the included items and any additional charges.",
+    q: "What is the price of a 4 BHK apartment?",
+    a: "The indicative starting price of a 4 BHK apartment is ₹5.04 Cr.",
   },
   {
-    q: "What is the payment plan for Adarsh Willow Bay apartments?",
-    a: "The payment plan has not been provided in the supplied project information. Buyers should request the official payment schedule, booking terms, cancellation conditions and refund policy before making any payment.",
+    q: "What is the price per square foot at Adarsh Willow Bay?",
+    a: "The confirmed developer base rate per sq. ft. has not been provided. Buyers should request a unit-specific quotation.",
   },
   {
-    q: "What is the possession date of Adarsh Willow Bay?",
-    a: "The homepage lists 2031 as the proposed possession year. Buyers should verify this timeline against the applicable official project documents and RERA records before making financial commitments.",
+    q: "Does the apartment price include GST and registration?",
+    a: "GST, stamp duty and registration charges may be additional. Buyers should check the detailed cost sheet.",
   },
   {
-    q: "How can buyers get the latest Adarsh Willow Bay price list?",
-    a: "Buyers can request the latest official price sheet and unit availability details from the project representative. The quotation should specify the apartment number, configuration, super built-up area, carpet area, additional charges and payment schedule.",
+    q: "What payment plan is available?",
+    a: "The official payment schedule has not been confirmed. Buyers should request the latest payment plan from the developer.",
+  },
+  {
+    q: "Are home loans available for Adarsh Willow Bay?",
+    a: "Home loan availability depends on the lender's project assessment and the buyer's financial eligibility.",
+  },
+  {
+    q: "What is the expected possession date?",
+    a: "The proposed possession timeline for Adarsh Willow Bay is 2031.",
+  },
+  {
+    q: "How can I get the Adarsh Willow Bay cost sheet?",
+    a: "Interested buyers can contact the sales team or an authorised channel partner to request the latest unit-wise cost sheet and payment details.",
+  },
+  {
+    q: "How can I book an apartment at Adarsh Willow Bay?",
+    a: "Contact the sales team to check availability, current pricing, booking terms and the required documentation before proceeding.",
   },
 ];
+
+export const metadata = pageMetadata(PAGE);
 
 export default function Page() {
   const schema = pageSchema(PAGE);

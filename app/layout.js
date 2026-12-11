@@ -94,7 +94,7 @@ export const metadata = {
   },
 
   verification: {
-    google: "",
+    google: "66J9Wl2Rzkb27LRmO1YJdFXZO6anUdKT4wpq90mF9z8",
   },
 };
 
