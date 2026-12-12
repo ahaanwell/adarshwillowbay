@@ -18,7 +18,7 @@ function LocationPage() {
           <div className="w-full h-px bg-gray-200 mb-6" />
           <DownloadActions/>
           <div className="space-y-6 text-gray-800 mt-6">
-  <p>Adarsh Willow Bay is located on Bellandur Lake Road, Kariyammana Agrahara, Bellandur, East Bangalore – 560037. The project is positioned within the established Bellandur residential and technology corridor, with access to the Outer Ring Road, Sarjapur Road, Marathahalli and other important parts of East and Southeast Bangalore.</p>
+  <p><strong><a href="https://www.adarshswillowbay.in/" className="text-primary">Adarsh Willow Bay</a></strong> is located on <b>Bellandur Lake Road, Kariyammana Agrahara, Bellandur, East Bangalore – 560037.</b> The project is positioned within the established Bellandur residential and technology corridor, with access to the Outer Ring Road, Sarjapur Road, Marathahalli and other important parts of East and Southeast Bangalore.</p>
 
   <p>The location provides connectivity to major employment centres such as Embassy Tech Village, RMZ Ecoworld and RMZ Ecospace. Based on the supplied project connectivity details, the Outer Ring Road is around 1.5 km away, while RMZ Ecoworld and RMZ Ecospace are approximately 3 km away. Embassy Tech Village is around 4 km from the project.</p>
 
@@ -77,7 +77,7 @@ function LocationPage() {
     <li><strong>Kempegowda International Airport:</strong> Around 40 km.</li>
   </ul>
 
-  <p>The main advantage of Adarsh Willow Bay's location is its access to the Outer Ring Road and the surrounding technology parks. The project also connects with Sarjapur Road, Marathahalli and HSR Layout, giving residents access to several employment and residential destinations across the eastern and southeastern parts of Bangalore.</p>
+  <p>The main advantage of <strong>Adarsh Willow Bay Location</strong> is its access to the Outer Ring Road and the surrounding technology parks. The project also connects with Sarjapur Road, Marathahalli and HSR Layout, giving residents access to several employment and residential destinations across the eastern and southeastern parts of Bangalore.</p>
 
   <h2 className="text-2xl font-bold">Adarsh Willow Bay Location Micro-Zone</h2>
 
@@ -248,7 +248,7 @@ function LocationPage() {
 
   <h2 className="text-2xl font-bold">Why Adarsh Willow Bay Location Works for Buyers</h2>
 
-  <p>Adarsh Willow Bay location is relevant for buyers who want access to the Outer Ring Road employment corridor and established residential neighbourhoods in East Bangalore. Its position in Bellandur connects the project with RMZ Ecoworld, RMZ Ecospace, Embassy Tech Village, Marathahalli and Sarjapur Road.</p>
+  <p><strong>Adarsh Willow Bay Location</strong> is relevant for buyers who want access to the Outer Ring Road employment corridor and established residential neighbourhoods in East Bangalore. Its position in Bellandur connects the project with RMZ Ecoworld, RMZ Ecospace, Embassy Tech Village, Marathahalli and Sarjapur Road.</p>
 
   <p>For families, the surrounding neighbourhood offers access to schools, hospitals, shopping centres and everyday services. Working professionals can benefit from the proximity to major office campuses along the Outer Ring Road.</p>
 

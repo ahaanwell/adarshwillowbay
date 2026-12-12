@@ -1,19 +1,12 @@
 import { notFound } from "next/navigation";
 import BlogDetailsPage from "./BlogDetailsPage";
-
+import { getBlogBySlug } from "@/lib/blogs";
 
 async function fetchBlogDetails(slug) {
   try {
-    const res = await fetch(`${process.env.NEXT_PUBLIC_API}/slug/${slug}`, {
-      headers: { "x-api-key": process.env.NEXT_PUBLIC_API_KEY },
-      next: { revalidate: 3600 },
-    });
-
-    if (!res.ok) return null;
-    const blogData = await res.json();
-    return blogData || null;
-  } catch (err) {
-    console.error("Fetch blog error:", err?.message);
+    return await getBlogBySlug(slug);
+  } catch (error) {
+    console.error("Failed to load blog details:", error);
     return null;
   }
 }

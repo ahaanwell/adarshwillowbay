@@ -120,7 +120,7 @@ export default function BangaloreSection() {
   </p>
 
   <p>
-    Two and three-bedroom apartments are among the configurations commonly considered by working professionals, couples and families. Actual rental income and investment returns depend on the individual property and should be assessed using current local market data rather than assumed yield estimates.
+    Two and three-bedroom apartments are among the configurations commonly considered by working professionals, couples and families. Actual <b><a href="https://www.adarshswillowbay.in/rent" className="text-primary">rental income</a></b> and investment returns depend on the individual property and should be assessed using current local market data rather than assumed yield estimates.
   </p>
 
   <h3 className="text-xl font-bold">Bangalore – A City with Expanding Opportunities</h3>

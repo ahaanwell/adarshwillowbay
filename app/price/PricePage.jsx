@@ -18,21 +18,21 @@ function PricePage() {
           <DownloadActions/>
           <div className="space-y-6 text-gray-800  mt-6">
   <p>
-    Apartments at <strong>Adarsh Willow Bay</strong>, located on Bellandur Lake Road in Bellandur, East Bangalore, start from ₹2.07 Cr and go up to approximately ₹5.04 Cr, depending on the apartment configuration and size. The project offers 2, 3, 3.5 and 4 BHK apartments ranging from 1,150 sq. ft. to 4,000 sq. ft.
+    Apartments at <strong><a href="https://www.adarshswillowbay.in/" className="text-primary">Adarsh Willow Bay</a></strong>, located on <b>Bellandur Lake Road in Bellandur</b>, <b>East Bangalore</b>, start from ₹2.07 Cr and go up to approximately ₹5.04 Cr, depending on the apartment configuration and size. The project offers 2, 3, 3.5 and 4 BHK apartments ranging from 1,150 sq. ft. to 4,000 sq. ft.
   </p>
 
   <p>
-    The indicative starting prices vary according to the apartment type. The final cost may depend on the selected unit, floor level, tower, apartment location, views and applicable additional charges.
+    The indicative starting prices vary according to the apartment type. The final cost may depend on the selected unit, floor level, tower, apartment <a href="https://www.adarshswillowbay.in/location" className="text-primary"><b>location</b></a>, views and applicable additional charges.
   </p>
 
   <p>
-    Spread across approximately 19 acres, Adarsh Willow Bay is planned with 1,109 apartments across 7 towers and 18 blocks. The project caters to different home requirements, from 2 BHK apartments for smaller families to larger 3.5 and 4 BHK residences.
+    Spread across approximately <b>19 acres</b>, Adarsh Willow Bay is planned with 1,109 apartments across 7 towers and 18 blocks. The project caters to different home requirements, from 2 BHK apartments for smaller families to larger 3.5 and 4 BHK residences.
   </p>
 
   <h2 className="text-2xl font-bold">Adarsh Willow Bay – Unit-Wise Price Details</h2>
 
   <p>
-    Check the floor plans page for detailed layouts and apartment dimensions. The indicative configuration-wise pricing structure is given below.
+    Check the <a href="https://www.adarshswillowbay.in/floor-plans" className="text-primary"><b>floor plans</b></a> page for detailed layouts and apartment dimensions. The indicative configuration-wise pricing structure is given below.
   </p>
 
   <div className="overflow-x-auto">
@@ -87,7 +87,7 @@ function PricePage() {
     Buyers interested in the project can compare the available configurations and request the latest unit-wise quotation. The final launch pricing, apartment availability and booking terms should be confirmed with the developer.
   </p>
 
-  <h2 className="text-2xl font-bold">Important Price Notes</h2>
+  <h3 className="text-xl font-bold">Important Price Notes</h3>
 
   <ul className="list-disc space-y-2 pl-6">
     <li><strong>Floor and Location Charges:</strong> The final apartment price may vary according to the selected floor, tower and unit location.</li>
@@ -123,7 +123,7 @@ function PricePage() {
   <h3 className="text-xl font-bold">Payment Milestone Schedule</h3>
 
   <p>
-    The official payment plan for Adarsh Willow Bay has not yet been confirmed in the available project information. Buyers should request the latest payment schedule before making a booking.
+    The official <a href="https://www.adarshswillowbay.in/payment-plan" className="text-primary"><b>payment plan</b></a> for Adarsh Willow Bay has not yet been confirmed in the available project information. Buyers should request the latest payment schedule before making a booking.
   </p>
 
   <p>The payment plan should clearly mention:</p>
@@ -229,7 +229,7 @@ function PricePage() {
   </ul>
 
   <p>
-    Rental income and future appreciation depend on market conditions, property specifications, demand, infrastructure development and the final purchase price. Buyers should evaluate these factors independently rather than relying on guaranteed returns.
+    <a href="https://www.adarshswillowbay.in/rent" className="text-primary"><b>Rental</b></a> income and future appreciation depend on market conditions, property specifications, demand, infrastructure development and the final purchase price. Buyers should evaluate these factors independently rather than relying on guaranteed returns.
   </p>
 
   <h3 className="text-xl font-bold">Why Bellandur Attracts Homebuyers</h3>

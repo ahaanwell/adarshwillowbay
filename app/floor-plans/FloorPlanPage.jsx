@@ -18,7 +18,7 @@ function FloorPlanPage() {
           <div className="w-full h-px bg-gray-200 mb-6" />
           <DownloadActions/>
           <div className="space-y-6 text-gray-800 mt-6">
-  <p>The <strong>Adarsh Willow Bay</strong> Floor Plan features thoughtfully planned 2, 3, 3.5 and 4 BHK apartments in sizes ranging from 1,150 sq. ft. to 4,000 sq. ft. Located on Bellandur Lake Road in Kariyammana Agrahara, Bellandur, East Bangalore, the residential development is planned across approximately 19 acres. It comprises 7 towers and 18 blocks, with a total of 1,109 apartments.</p>
+  <p>The <strong><a href="https://www.adarshswillowbay.in/floor-plans" className="text-primary">Adarsh Willow Bay</a></strong> Floor Plan features thoughtfully planned <b>2, 3, 3.5 and 4 BHK apartments</b> in sizes ranging from <b>1,150 sq. ft. to 4,000 sq. ft.</b> Located on <b>Bellandur Lake Road in Kariyammana Agrahara</b>, Bellandur, East Bangalore, the residential development is planned across approximately <b>19 acres</b>. It comprises 7 towers and 18 blocks, with a total of 1,109 apartments.</p>
 
   <p>The apartment layouts are planned to accommodate different family sizes and lifestyle requirements. Buyers can explore compact 2 BHK homes, spacious 3 BHK apartments, larger 3.5 BHK residences and premium 4 BHK homes. The proposed development also includes approximately 80% open space and a 50,000 sq. ft. clubhouse.</p>
 

@@ -79,6 +79,61 @@ export default function PriceListSection() {
           </div>
 
         </div>
+
+        <div className="mt-8 space-y-4">
+          <h3 className="text-xl font-bold">
+            Adarsh Willow Bay – Expected EOI Amount
+          </h3>
+          <p>
+            The expected Expression of Interest (EOI) amount varies by apartment
+            configuration. Buyers should confirm the final EOI amount, refund
+            terms and booking conditions directly with the authorised sales team
+            before making a payment.
+          </p>
+          <div className="overflow-x-auto">
+            <table
+              className="w-full text-sm md:text-base"
+              role="table"
+              aria-label="Expected EOI amount by apartment type"
+            >
+              <thead>
+                <tr className="border bg-primary text-white border-gray-200">
+                  <th className="px-2 py-1 text-center font-bold">Unit Type</th>
+                  <th className="px-2 py-1 text-center font-bold">
+                    Expected EOI Amount
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b border-gray-300 hover:bg-gray-50 transition">
+                  <td className="px-2 py-2 text-center text-black">2 BHK</td>
+                  <td className="px-2 py-2 text-center font-medium text-primary">
+                    ₹2–5 Lakhs
+                  </td>
+                </tr>
+                <tr className="border-b border-gray-300 hover:bg-gray-50 transition">
+                  <td className="px-2 py-2 text-center text-black">3 BHK</td>
+                  <td className="px-2 py-2 text-center font-medium text-primary">
+                    ₹3–8 Lakhs
+                  </td>
+                </tr>
+                <tr className="border-b border-gray-300 hover:bg-gray-50 transition">
+                  <td className="px-2 py-2 text-center text-black">3.5 BHK</td>
+                  <td className="px-2 py-2 text-center font-medium text-primary">
+                    ₹5–10 Lakhs
+                  </td>
+                </tr>
+                <tr className="border-b border-gray-300 hover:bg-gray-50 transition">
+                  <td className="px-2 py-2 text-center text-black">4 BHK</td>
+                  <td className="px-2 py-2 text-center font-medium text-primary">
+                    ₹10–15 Lakhs
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
         <div className="space-y-6 text-gray-800 mt-6">
   <p>
     <em>Note: Prices are indicative and subject to change. The final apartment cost may vary depending on the selected unit, floor level, tower location, preferential location charges (PLC), parking, applicable taxes, and other statutory charges. The confirmed price will be provided in the official cost sheet at the time of booking.</em>
@@ -87,7 +142,7 @@ export default function PriceListSection() {
   <h3 className="text-xl font-bold">Payment Plan, Maintenance Charges and Cost Sheet Details</h3>
 
   <p>
-    The Adarsh Willow Bay payment plan and construction-linked payment schedule are yet to be officially confirmed. Buyers should obtain the latest payment structure from the developer or authorised sales team before making a booking. The payment schedule may be structured around booking confirmation, agreement execution, construction progress, and possession milestones.
+    The <b><a href="https://www.adarshswillowbay.in/payment-plan" className="text-primary">Adarsh Willow Bay payment plan</a></b> and construction-linked payment schedule are yet to be officially confirmed. Buyers should obtain the latest payment structure from the developer or authorised sales team before making a booking. The payment schedule may be structured around booking confirmation, agreement execution, construction progress, and <b><a href="https://www.adarshswillowbay.in/possession-date" className="text-primary">possession</a></b> milestones.
   </p>
 
   <div className="overflow-x-auto">

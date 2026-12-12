@@ -14,7 +14,7 @@ const galleryImages = [
   { id: 8,  src: "./images/gallery/image5.webp",  alt: "Adarsh Willow Bay clubhouse with swimming pool and deck" },
 ];
 
-export default function GallerySection() {
+export default function GallerySection({ showHeading = true }) {
   const [lightboxIndex, setLightboxIndex] = useState(null);
 
   const openLightbox = (index) => setLightboxIndex(index);
@@ -35,18 +35,22 @@ export default function GallerySection() {
   return (
     <section
       id="gallery"
-      aria-labelledby="gallery-heading"
+      aria-labelledby={showHeading ? "gallery-heading" : undefined}
       className="w-full bg-white pt-14 px-3 md:px-0"
     >
       <div className="max-w-5xl mx-auto">
-        <h2
-          id="gallery-heading"
-          className="text-xl md:text-2xl font-semibold text-gray-900 text-center mb-2"
-        >
-          Adarsh Willow Bay Gallery
-        </h2>
+        {showHeading && (
+          <>
+            <h2
+              id="gallery-heading"
+              className="text-xl md:text-2xl font-semibold text-gray-900 text-center mb-2"
+            >
+              Adarsh Willow Bay Gallery
+            </h2>
 
-        <div className="w-full h-px bg-gray-200 mb-10" />
+            <div className="w-full h-px bg-gray-200 mb-10" />
+          </>
+        )}
 
         <div
           className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4"

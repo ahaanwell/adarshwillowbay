@@ -24,7 +24,7 @@ function AmenitiesPage() {
 
   <p>The project is planned with approximately <strong>80% open space</strong>, giving importance to landscaped areas and outdoor community spaces. These areas are intended to create a comfortable residential environment where residents can spend time outdoors, enjoy recreational activities, and interact with neighbours. The combination of a large clubhouse and open spaces is planned to bring everyday lifestyle facilities within the gated community.</p>
 
-  <p>Adarsh Willow Bay in East Bangalore is planned as a residential community for families, working professionals, and senior residents. Its proposed amenity facilities are intended to support different daily routines, from exercise and recreation to relaxation and community interaction. The clubhouse is expected to be a central destination for indoor activities and resident gatherings.</p>
+  <p><strong><a href="https://www.adarshswillowbay.in/" className="text-primary">Adarsh Willow Bay</a></strong> in East Bangalore is planned as a residential community for families, working professionals, and senior residents. Its proposed amenity facilities are intended to support different daily routines, from exercise and recreation to relaxation and community interaction. The clubhouse is expected to be a central destination for indoor activities and resident gatherings.</p>
 
   <p>Located in Bellandur, the project is close to important employment destinations along the Outer Ring Road, including RMZ Ecoworld, RMZ Ecospace, and Embassy Tech Village. Its planned in-house lifestyle facilities aim to offer residents additional convenience alongside access to the wider social and commercial infrastructure of East Bangalore.</p>
 
@@ -171,11 +171,11 @@ function AmenitiesPage() {
 
   <h3 className="text-xl font-bold">RERA and Planning Standards</h3>
 
-  <p>The amenity areas at Adarsh Willow Bay form part of the proposed project layout and residential planning. Buyers should check the project's RERA registration details, sanctioned building plans, and approved amenity schedule before making a booking.</p>
+  <p>The amenity areas at Adarsh Willow Bay form part of the proposed project layout and residential planning. Buyers should check the project's <b><a href="https://www.adarshswillowbay.in/rera" className="text-primary">RERA registration details</a></b>, sanctioned building plans, and approved amenity schedule before making a booking.</p>
 
   <p>The official documents should clarify the final clubhouse size, open-space allocation, individual amenity facilities, tower layout, parking arrangements, and common-area specifications. Any changes to the proposed facilities should be assessed against the registered project details and applicable approvals.</p>
 
-  <p>See the <strong>Adarsh Willow Bay master plan</strong> and floor plan documents to understand the proposed residential layout and the distribution of shared spaces. The final approved plans and project documents should take precedence over preliminary marketing material.</p>
+  <p>See the <strong><a href="https://www.adarshswillowbay.in/master-plan" className="text-primary">Adarsh Willow Bay master plan</a></strong> and <b><a href="https://www.adarshswillowbay.in/floor-plans" className="text-primary">floor plan</a></b> documents to understand the proposed residential layout and the distribution of shared spaces. The final approved plans and project documents should take precedence over preliminary marketing material.</p>
 
   <h3 className="text-xl font-bold">Why Amenities Matter at Adarsh Willow Bay</h3>
 

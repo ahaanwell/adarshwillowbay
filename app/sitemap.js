@@ -1,21 +1,12 @@
+import { getBlogs } from "@/lib/blogs";
+
 export default async function sitemap() {
   const baseUrl = "https://www.adarshswillowbay.in";
 
   let blogs = [];
 
   try {
-    const res = await fetch(
-      process.env.NEXT_PUBLIC_API,
-      {
-        headers: {
-          "x-api-key": process.env.NEXT_PUBLIC_API_KEY,
-        },
-        next: { revalidate: 3600 },
-      }
-    );
-
-    const data = await res.json();
-    blogs = data?.blogs ?? [];
+    blogs = await getBlogs();
   } catch (error) {
     console.error("Failed to fetch blogs for sitemap:", error);
   }
@@ -32,6 +23,10 @@ export default async function sitemap() {
     "/location",
     "/master-plan",
     "/amenities",
+    "/gallery",
+    "/contact",
+    "/privacy-policy",
+    "/disclaimer",
   ].map((path) => ({
     url: `${baseUrl}${path}`,
     lastModified: new Date(),

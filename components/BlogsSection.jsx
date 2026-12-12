@@ -1,19 +1,16 @@
 import Image from "next/image";
 import Link from "next/link";
-async function getBlogs() {
-  const res = await fetch(process.env.NEXT_PUBLIC_API || "https://m2nblogcmsapi.vercel.app/api/blogs/project/adarsh-willow-bay", {
-    headers: { "x-api-key": process.env.NEXT_PUBLIC_API_KEY || "sk_adarsh_urbanite_7750f1b9de706a7e928fbd111b4cf588f977b34ac978d3a4" },
-    next: { revalidate: 60 }
-  });
-  if (!res.ok) return [];
-
-  const data = await res.json();
-  return data.blogs || [];
-}
+import { getBlogs } from "@/lib/blogs";
 
 export default async function BlogSection() {
+  let blogs = [];
 
-const blogs = await getBlogs();
+  try {
+    blogs = await getBlogs();
+  } catch (error) {
+    console.error("Failed to load Adarsh Willow Bay blogs:", error);
+  }
+
   if (!blogs || blogs.length === 0) return null;
   return (
     <section

@@ -99,7 +99,7 @@ export default function FloorPlanSection() {
   <h3 className="text-xl font-bold">Best Units for End-Use</h3>
 
   <p>
-    For families looking to purchase a home near Bellandur's major IT employment hubs, Adarsh Willow Bay offers different apartment configurations to suit varied residential requirements. The choice of apartment, floor level, and tower location will depend on individual preferences.
+    For families looking to purchase a home near Bellandur's major IT employment hubs, <b><a href="https://www.adarshswillowbay.in/offers" className="text-primary">Adarsh Willow Bay offers</a></b> different apartment configurations to suit varied residential requirements. The choice of apartment, floor level, and tower location will depend on individual preferences.
   </p>
 
   <p>

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { FaFacebookF, FaInstagram, FaLinkedinIn, FaTwitter, FaYoutube } from "react-icons/fa";
 
 export default function Footer() {
@@ -7,27 +8,45 @@ export default function Footer() {
 
         <div className="lg:px-6">
           <p className="text-xs text-gray-700 leading-relaxed">
-            <span className="font-medium">Disclaimer</span> : Please be advised that this website
-            is not an official site and serves solely as an informational portal managed by a RERA
-            authorized real estate agent. It does not constitute an offer or guarantee of any
-            services. The prices displayed on this website are subject to change without prior
-            notice, and the availability of properties cannot be guaranteed. The images showcased
-            on this website are for representational purposes only and may not accurately reflect
-            the actual properties. We may share your data with Real Estate Regulatory Authority
-            (RERA) registered Developers for further processing as necessary. Additionally, we may
-            send updates and information to the mobile number or email address registered with us.
-            All rights reserved. The content, design, and information on this website are protected
-            by copyright and other intellectual property rights. Any unauthorized use or
-            reproduction of the content may violate applicable laws. For accurate and up-to-date
-            information regarding services, pricing, availability, and any other details, it is
-            recommended to contact us directly through the provided contact information on this
-            website. Thank you for visiting our website.
+            <span className="font-medium">Disclaimer</span>: This website is an independent
+            informational portal for Adarsh Willow Bay, managed by a RERA-authorized real estate
+            agent and not by the official developer. Project facts, apartment configurations,
+            sizes, amenities, prices, possession timelines and availability are indicative and may
+            be revised without notice. Images, maps and visual presentations are for reference only
+            and should not be treated as final representations of the development. Visitors should
+            verify the developer&apos;s identity, RERA registration, approvals, title records,
+            cost sheet and Agreement for Sale through official sources before booking or making a
+            payment. Enquiry details may be shared with RERA-registered developers or authorized
+            sales partners for response and follow-up, and may be used to send relevant project
+            updates by phone, SMS, email or WhatsApp. Website content is provided for general
+            information and does not create an offer, guarantee or contractual commitment.
           </p>
         </div>
 
         {/* Divider */}
           <div className="border-t border-gray-200"></div>
-
+          <div className="flex justify-center gap-4 text-xs md:text-sm">
+            <Link
+              href="/privacy-policy"
+              className="font-medium text-primary hover:underline"
+            >
+              Privacy Policy
+            </Link>
+            <span className="mx-2 text-gray-300">|</span>
+            <Link
+              href="/disclaimer"
+              className="font-medium text-primary hover:underline"
+            >
+              Disclaimer
+            </Link>
+            <span className="mx-2 text-gray-300">|</span>
+            <Link
+              href="/contact"
+              className="font-medium text-primary hover:underline"
+            >
+              Contact
+            </Link>
+          </div>
           {/* Social Media */}
           <div className="flex justify-center gap-5">
             <a
@@ -81,7 +100,7 @@ export default function Footer() {
           <p className="text-center text-xs md:text-sm text-gray-600">
             © 2026 Adarsh Willow Bay. All rights reserved.
             <span className="hidden md:inline mx-2 text-gray-300">|</span>
-            <br className="md:hidden" />
+            <span className="mx-2 text-gray-300">|</span>
             Developed and Marketing by{" "}
             <a
               href="https://www.mndigitalagency.com/"

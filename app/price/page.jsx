@@ -5,9 +5,10 @@ import { pageMetadata, pageSchema } from "@/lib/seo";
 const PAGE = {
   path: "/price",
   name: "Price",
-  title: "Adarsh Willow Bay Price | 2, 3, 3.5 & 4 BHK | ₹2.07 Cr*",
+  title:
+    "Adarsh Willow Bay | 1–4 BHK from ₹2.07 Cr | December 2026 Update",
   description:
-    "Check indicative Adarsh Willow Bay prices from ₹2.07 Cr to ₹5.04 Cr for 2, 3, 3.5 and 4 BHK apartments on Bellandur Lake Road, including sizes, cost sheet and payment guidance.",
+    "Adarsh Willow Bay starts at ₹2.07 Cr for spacious 1–4 BHK apartments of 750–4,000 sq ft on Bellandur Lake Road. Enquire now for the latest price list.",
   keywords: [
     "Adarsh Willow Bay",
     "Adarsh Willow Bay price",

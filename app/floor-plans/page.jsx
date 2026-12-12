@@ -5,9 +5,9 @@ import { pageMetadata, pageSchema } from "@/lib/seo";
 const PAGE = {
   path: "/floor-plans",
   name: "Floor Plan",
-  title: "Adarsh Willow Bay Floor Plans | 2, 3, 3.5 & 4 BHK",
+  title: "Adarsh Willow Bay Floor Plan |1 to 4 BHK | Layout Plan",
   description:
-    "Explore proposed Adarsh Willow Bay floor plans for 2, 3, 3.5 and 4 BHK apartments ranging from 1,150 to 4,000 sq. ft., including layouts and project planning details.",
+    "Adarsh Willow Bay Floor Plan offers spacious 1 to 4 BHK layouts. Explore detailed unit plans, dimensions, and carpet area for this luxury Bellandur Lake Road Apartments.",
   keywords: [
     "Adarsh Willow Bay",
     "Adarsh Willow Bay floor plan",

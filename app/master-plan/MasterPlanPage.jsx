@@ -18,9 +18,9 @@ function MasterPlanPage() {
           <div className="w-full h-px bg-gray-200 mb-6" />
           <DownloadActions/>
           <div className="space-y-6 text-gray-800 mt-6">
-  <p>The <strong>Adarsh Willow Bay Master Plan</strong> presents the overall layout of a proposed 19-acre residential apartment development on Bellandur Lake Road, Kariyammana Agrahara, Bellandur, East Bangalore. The project is planned with 7 residential towers and 18 blocks, accommodating approximately 1,109 apartments. The master plan helps buyers understand the proposed tower positions, open spaces, internal roads, parking arrangements, clubhouse location and distribution of community amenities across the development.</p>
+  <p>The <strong>Adarsh Willow Bay Master Plan</strong> presents the overall layout of a proposed <b>19-acre residential apartment</b> development on <b>Bellandur Lake Road</b>, Kariyammana Agrahara, Bellandur, East Bangalore. The project is planned with <b>7 residential towers and 18 blocks</b>, accommodating approximately <b>1,109 apartments</b>. The master plan helps buyers understand the proposed tower positions, open spaces, internal roads, parking arrangements, clubhouse <a href="https://www.adarshswillowbay.in/location" className="text-primary"><b>location</b></a> and distribution of community amenities across the development.</p>
 
-  <p>The project offers 2, 3, 3.5 and 4 BHK apartments, with sizes ranging from 1,150 sq. ft. to 4,000 sq. ft. The proposed development includes approximately 80% open space, a 50,000 sq. ft. clubhouse, basement parking and more than 40 indoor and outdoor amenities. The building structure is planned with 2 basements, a ground floor and 13 upper floors.</p>
+  <p>The project offers <b>2, 3, 3.5 and 4 BHK apartments</b>, with sizes ranging from <b>1,150 sq. ft. to 4,000 sq. ft.</b> The proposed development includes approximately <b>80% open space</b>, a <b>50,000 sq. ft. clubhouse</b>, <b>basement parking</b> and more than <b>40 indoor and outdoor amenities</b>. The building structure is planned with <b>2 basements</b>, a <b>ground floor</b> and <b>13 upper floors</b>.</p>
 
   <p>The master plan is useful for buyers because it shows how the entire residential community is organised. It provides an overview of the proposed tower arrangement, landscaped areas, internal circulation, parking access and shared facilities before buyers select an apartment.</p>
 
@@ -120,7 +120,7 @@ function MasterPlanPage() {
 
   <h2 className="text-2xl font-bold">Adarsh Willow Bay Township Layout</h2>
 
-  <p>The Adarsh Willow Bay township layout is planned across approximately 19 acres, with 7 towers and 18 residential blocks. The development combines high-rise apartments with landscaped open areas and shared lifestyle facilities.</p>
+  <p>The <strong><a href="https://www.adarshswillowbay.in/" className="text-primary">Adarsh Willow Bay township</a></strong> layout is planned across approximately 19 acres, with 7 towers and 18 residential blocks. The development combines high-rise apartments with landscaped open areas and shared lifestyle facilities.</p>
 
   <p>The proposed layout includes:</p>
 
@@ -165,7 +165,7 @@ function MasterPlanPage() {
 
   <h2 className="text-2xl font-bold">Apartment Types in the Master Plan of Adarsh Willow Bay</h2>
 
-  <p>Adarsh Willow Bay offers four proposed apartment configurations, ranging from 1,150 sq. ft. to 4,000 sq. ft. The master plan shows the residential development as a whole, while detailed room arrangements and internal dimensions are covered in the floor plan drawings.</p>
+  <p><b><a href="https://www.adarshswillowbay.in/offers" className="text-primary">Adarsh Willow Bay offers</a></b> four proposed apartment configurations, ranging from 1,150 sq. ft. to 4,000 sq. ft. The master plan shows the residential development as a whole, while detailed room arrangements and internal dimensions are covered in the floor plan drawings.</p>
 
   <p>The apartment options are planned to suit different family sizes and space requirements.</p>
 
@@ -261,11 +261,11 @@ function MasterPlanPage() {
 
   <h2 className="text-2xl font-bold">Master Plan PDF and Downloads</h2>
 
-  <p>The Adarsh Willow Bay Master Plan PDF will help prospective buyers study the complete site arrangement in greater detail. It can show the position of residential towers, internal roads, landscaped areas, clubhouse, parking zones and common amenity spaces.</p>
+  <p>The <b>Adarsh Willow Bay Master Plan PDF</b> will help prospective buyers study the complete site arrangement in greater detail. It can show the position of residential towers, internal roads, landscaped areas, clubhouse, parking zones and common amenity spaces.</p>
 
   <p>Buyers can use the master plan PDF along with the floor plan and cost sheet to compare tower locations, apartment configurations and the overall development layout before making a booking decision.</p>
 
-  <p>Before finalising an apartment, buyers should request the latest available master plan, floor plan, price sheet, cost sheet and applicable approval documents. The final sanctioned layout and project registration details should be verified before making any payment.</p>
+  <p>Before finalising an apartment, buyers should request the latest available master plan, <b><a href="https://www.adarshswillowbay.in/floor-plans" className="text-primary">floor plan</a></b>, <b><a href="https://www.adarshswillowbay.in/price" className="text-primary">price sheet</a></b> and applicable approval documents. The final sanctioned layout and project registration details should be verified before making any payment.</p>
 </div>
 <div className="space-y-6 text-gray-800 mt-6">
   <h2 className="text-2xl font-bold text-center">Frequently Asked Questions</h2>

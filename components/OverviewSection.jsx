@@ -80,7 +80,7 @@ export default function OverviewSection() {
   <h3 className="text-xl font-bold">Key Dates</h3>
 
   <p>
-    Adarsh Willow Bay is currently planned as a pre-launch residential project, with possession targeted for 2031.
+    Adarsh Willow Bay is currently planned as a <b><a href="https://www.adarshswillowbay.in/launch-update" className="text-primary">pre-launch</a></b> residential project, with possession targeted for 2031.
   </p>
 
   <ul className="list-disc space-y-2 pl-6">
@@ -96,7 +96,7 @@ export default function OverviewSection() {
     <li><strong>December 2026:</strong> Adarsh Willow Bay is being presented as a pre-launch residential development in Bellandur, East Bangalore.</li>
     <li><strong>Project Planning:</strong> The proposed development comprises 19 acres, 7 towers, 18 blocks, and 1,109 residential apartments.</li>
     <li><strong>Apartment Configurations:</strong> 2, 3, 3.5, and 4 BHK homes are planned, with prices starting at ₹2.07 crore.</li>
-    <li><strong>Amenities &amp; Infrastructure:</strong> The project plan includes a 50,000 sq. ft. clubhouse, 40+ indoor and outdoor amenities, 80% open space, and 1,636 proposed parking spaces.</li>
+    <li><strong>Amenities &amp; Infrastructure:</strong> The <b><a href="https://www.adarshswillowbay.in/project-plan" className="text-primary">project plan</a></b> includes a 50,000 sq. ft. clubhouse, 40+ indoor and outdoor amenities, 80% open space, and 1,636 proposed parking spaces.</li>
   </ul>
 
   <p>
@@ -106,37 +106,37 @@ export default function OverviewSection() {
   <h3 className="text-xl font-bold">What does Willow Bay mean?</h3>
 
   <p>
-    The name Adarsh Willow Bay brings together the imagery of willow trees and a peaceful waterfront setting. Willow trees are commonly associated with greenery, shade, and tranquillity, while the word Bay suggests a calm, open environment. Together, the name conveys the idea of a residential community designed around open spaces, landscaped surroundings, and a comfortable living environment. The project's proposed 80% open space and landscaped areas complement this nature-inspired identity.
+    The name <strong>Adarsh Willow Bay</strong> brings together the imagery of willow trees and a peaceful waterfront setting. Willow trees are commonly associated with greenery, shade, and tranquillity, while the word Bay suggests a calm, open environment. Together, the name conveys the idea of a residential community designed around open spaces, landscaped surroundings, and a comfortable living environment. The project's proposed 80% open space and landscaped areas complement this nature-inspired identity.
   </p>
 
   <h3 className="text-xl font-bold">RERA</h3>
 
   <p>
-    Adarsh Willow Bay is currently being presented as a pre-launch residential project. The homepage lists the RERA number as Coming Soon, and the supporting approval documents should be verified before any booking or payment. Buyers should check the applicable Karnataka RERA registration details and approved project documents.
+    Adarsh Willow Bay is currently being presented as a pre-launch residential project. The homepage lists the RERA number as Coming Soon, and the supporting approval documents should be verified before any booking or payment. Buyers should check the applicable <a href="https://www.adarshswillowbay.in/rera" className="text-primary"><b>Karnataka RERA registration details</b></a> and approved project documents.
   </p>
 
   <h3 className="text-xl font-bold">Reviews</h3>
 
   <p>
-    <b>Adarsh Willow Bay reviews</b> and buyer feedback will become more meaningful as the project progresses through its launch and development stages. At present, buyers can evaluate the proposed project based on its Bellandur location, 19-acre master plan, apartment configurations, planned clubhouse, and connectivity to major IT employment hubs. Verified customer reviews and independent ratings should be considered once reliable feedback becomes available.
+    <b><a href="https://www.adarshswillowbay.in/reviews" className="text-primary">Adarsh Willow Bay reviews</a></b> and buyer feedback will become more meaningful as the project progresses through its launch and development stages. At present, buyers can evaluate the proposed project based on its Bellandur location, 19-acre master plan, apartment configurations, planned clubhouse, and <b><a href="https://www.adarshswillowbay.in/connectivity" className="text-primary">connectivity</a></b> to major IT employment hubs. Verified customer reviews and independent ratings should be considered once reliable feedback becomes available.
   </p>
 
   <h3 className="text-xl font-bold">Brochure</h3>
 
   <p>
-    The <strong>Adarsh Willow Bay Brochure</strong> is expected to provide a detailed overview of the proposed residential development, including the master plan, apartment floor plans, clubhouse specifications, amenities, and pricing. Interested buyers can refer to the project brochure and supporting documents to understand the proposed development and apartment configurations.
+    The <strong><a href="https://www.adarshswillowbay.in/brochure" className="text-primary">Adarsh Willow Bay Brochure</a></strong> is expected to provide a detailed overview of the proposed residential development, including the master plan, apartment floor plans, clubhouse specifications, amenities, and pricing. Interested buyers can refer to the project brochure and supporting documents to understand the proposed development and apartment configurations.
   </p>
 
   <h3 className="text-xl font-bold">EOI (Expression of Interest)</h3>
 
   <p>
-    The <b>Adarsh Willow Bay EOI (Expression of Interest)</b> process and registration terms should be confirmed with the developer or authorised sales team. Interested buyers can enquire about the booking procedure, applicable EOI amount, refund conditions, and priority allotment terms during the pre-launch phase.
+    The <b><a href="https://www.adarshswillowbay.in/eoi-booking" className="text-primary">Adarsh Willow Bay EOI (Expression of Interest)</a></b> process and registration terms should be confirmed with the developer or authorised sales team. Interested buyers can enquire about the booking procedure, applicable EOI amount, refund conditions, and priority allotment terms during the pre-launch phase.
   </p>
 
   <h3 className="text-xl font-bold">Payment Plan</h3>
 
   <p>
-    The <b>Adarsh Willow Bay payment plan</b> and construction-linked payment schedule are yet to be confirmed. Buyers should obtain the official payment schedule from the developer or authorised sales team before proceeding with an expression of interest or booking. The final payment structure may depend on the apartment configuration, agreement terms, and construction milestones.
+    The <b><a href="https://www.adarshswillowbay.in/payment-plan" className="text-primary">Adarsh Willow Bay payment plan</a></b> and construction-linked payment schedule are yet to be confirmed. Buyers should obtain the official payment schedule from the developer or authorised sales team before proceeding with an expression of interest or booking. The final payment structure may depend on the apartment configuration, agreement terms, and construction milestones.
   </p>
 
   <h3 className="text-xl font-bold">About the Builder</h3>
